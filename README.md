@@ -34,7 +34,7 @@ CREATE DATABASE hostel_db;
 
 ### 3. Compile the Application
 ```bash
-cd /home/himansh/hostel1
+cd /home/shravani/hostel1
 javac -cp lib/mysql-connector-j-9.5.0.jar -d bin src/*.java
 ```
 
